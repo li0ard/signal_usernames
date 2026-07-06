@@ -1,6 +1,6 @@
 # signal_usernames
 
-Signal usernames research ([Article (in Russian)](https://blog.li0ard.rest/editor/signal_usernames))
+Signal usernames research ([Article (in Russian)](https://blog.li0ard.rest/signal_usernames))
 
 This repository explores the generation and parsing of `signal.me` links and how to retrieve an account identifier (ACI) by nickname
 
