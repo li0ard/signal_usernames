@@ -1,0 +1,20 @@
+{
+  "name": "@li0ard/signal_usernames",
+  "module": "src/index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/google-protobuf": "^3.15.12",
+    "protoc-gen-ts": "^0.8.7"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@noble/ciphers": "^2.2.0",
+    "@noble/curves": "^2.2.0",
+    "@noble/hashes": "^2.2.0",
+    "@scure/base": "^2.2.0",
+    "google-protobuf": "^4.0.2"
+  }
+}
